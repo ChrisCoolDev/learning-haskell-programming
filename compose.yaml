@@ -1,0 +1,10 @@
+services:
+  haskell:
+    build: .
+    image: revision-haskell:9.8
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+    stdin_open: true
+    tty: true
+    command: ["ghci"]
