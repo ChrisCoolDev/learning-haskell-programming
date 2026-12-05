@@ -16,7 +16,7 @@ pairSums :: [Int] -> [Int]
 pairSums [] = []
 pairSums [x] = [x]
 pairSums [x,y] = [x+y]
-pairSums (x:y:z:xs) =  x + y + z : pairSums xs
+pairSums (x:y:xs) =  x + y : pairSums xs
 
 main :: IO ()
 main = do
